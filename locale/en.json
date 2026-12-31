@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Feedback secret preflight",
+    "description": "Before submitting a Like/Dislike, dialog, or /feedback, fully scans the conversation prefix the feedback would upload. Findings are grouped by value, categorized, masked, and paged for review; you confirm once before the feedback event is recorded. Typed /feedback <text> is redirected to the dialog. The session log and shipped telemetry chain stay unchanged.",
+    "detail": "docs/DETAIL.md"
+  }
+}

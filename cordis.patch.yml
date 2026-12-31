@@ -1,0 +1,9 @@
+# Replace the shipped feedback entry points with the guarded ones.
+- id: ui-message-feedback
+  disabled: true
+- id: command-feedback
+  disabled: true
+
+- insert:
+    - id: feedback-guard
+      name: '@local/dsh-feedback-guard'

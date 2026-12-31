@@ -1,0 +1,56 @@
+{
+  "name": "@local/dsh-feedback-guard",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "description": "Grouped, paginated sensitive-content preflight with a single final confirmation before submitting DSH session feedback.",
+  "author": "mizuki5101",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mizuki5101/dsh-feedback-guard.git"
+  },
+  "homepage": "https://github.com/mizuki5101/dsh-feedback-guard#readme",
+  "bugs": {
+    "url": "https://github.com/mizuki5101/dsh-feedback-guard/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "privacy",
+    "feedback"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "host.js",
+    "scanner.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-commands"
+      ]
+    }
+  }
+}
